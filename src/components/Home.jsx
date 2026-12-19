@@ -7,7 +7,7 @@
 
    //}
    return (
-     <div>Home
+     <div>this is my code
       <button onClick={ ()=> nav("/SDM") }>About</button>
       <button onClick={()=>nav("/product")}>Products</button>
     <button onClick={()=>nav("/state")}>state</button>
